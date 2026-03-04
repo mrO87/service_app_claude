@@ -1,7 +1,7 @@
 # Bossuyt Technieker — Planning
 
-> Service & interventie-app voor HVAC-, koeltechniek- en grootkeuken-techniekers.
-> Doel: digitale werkbonnen, klant-/toestelbeheer, opvolging en PDF-export.
+> Service & interventie-app voor techniekers professionele keukenapparatuur in horeca en grootkeukens..
+> Doel: digitale werkbonnen, klant-/toestelbeheer, technieker en resource beheer, opvolging en PDF-export.
 
 ---
 
@@ -19,7 +19,7 @@
 
 ### 1.2 Interventie Rapport (Werkbon)
 - Vrij tekstveld voor beschrijving uitgevoerd werk
-- Foto's toevoegen via camera
+- Foto's toevoegen via camera of bestanden op gsm
 - Tijdregistratie: aankomsttijd, start werk, einde werk
 - Statusbeheer: aangekomen / bezig / wacht op onderdelen / afgewerkt
 
@@ -31,7 +31,8 @@
 
 ### 1.4 Onderdelen & Artikelen
 - Verbruikte onderdelen toevoegen aan werkbon (artikelcode, beschrijving, aantal)
-- Aparte lijst voor te bestellen onderdelen met prioriteitsvlag
+- later te implementeren dat standaard enkel onderdelen van geselecteerd toestel kunnen toegevoegd worden. systeem geeft meldkng als onderdeel niet tot toestel behoord.
+- Aparte lijst voor te bestellen onderdelen met indicator of eerst via offerte gewerkt dient te worden.
 
 ### 1.5 Digitale Handtekening & PDF Export
 - Klant tekent op touchscreen (tablet/telefoon)
@@ -43,7 +44,7 @@
   - Opvolgacties
   - Tijdstempel
   - Handtekening klant
-- Optie om PDF per e-mail te versturen naar klant
+- Optie om PDF per e-mail te versturen naar klant, deze email moet later steeds via admin paneel zodat eerst door een admin een check kan uitgevoerd worden.
 
 ---
 
